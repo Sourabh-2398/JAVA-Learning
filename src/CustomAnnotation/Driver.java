@@ -5,7 +5,7 @@ public class Driver {
         Eagle eagle = new Eagle();
         Category[] categories = eagle.getClass().getAnnotationsByType(Category.class);
         for (Category category : categories) {
-            System.out.println(category.name() );
+            System.out.println(category.name());
         }
     }
 }

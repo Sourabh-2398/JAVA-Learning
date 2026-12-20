@@ -1,7 +1,5 @@
 package Learning;
 
-import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
@@ -23,8 +21,7 @@ public class ConcurrentModificationExceptionExample {
         while (it.hasNext()) {
             String value = it.next();
             System.out.println("List Value:" + value);
-            if (value.equals("3"))
-                myList.remove(value);
+            if (value.equals("3")) myList.remove(value);
         }
 
         Map<String, String> myMap = new ConcurrentHashMap<>();
@@ -38,9 +35,8 @@ public class ConcurrentModificationExceptionExample {
             System.out.println("Map Value:" + myMap.get(key));
             if (key.equals("2")) {
                 myMap.put("1", "4");
-                 myMap.put("4", "4");
+                myMap.put("4", "4");
             }
         }
-
     }
 }

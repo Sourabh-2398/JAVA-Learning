@@ -1,4 +1,3 @@
 package Interfaces;
 
-public interface LivingThings {
-}
+public interface LivingThings {}

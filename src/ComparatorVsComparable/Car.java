@@ -2,7 +2,7 @@ package ComparatorVsComparable;
 
 import java.util.Objects;
 
-public class Car  implements Comparable<Car>{
+public class Car implements Comparable<Car> {
     private String brand;
     private String model;
     private int year;
@@ -41,7 +41,9 @@ public class Car  implements Comparable<Car>{
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
         Car car = (Car) o;
-        return year == car.year && Objects.equals(brand, car.brand) && Objects.equals(model, car.model);
+        return year == car.year
+                && Objects.equals(brand, car.brand)
+                && Objects.equals(model, car.model);
     }
 
     @Override
@@ -51,6 +53,6 @@ public class Car  implements Comparable<Car>{
 
     @Override
     public int compareTo(Car o) {
-        return this.getYear()-o.getYear();
+        return this.getYear() - o.getYear();
     }
 }

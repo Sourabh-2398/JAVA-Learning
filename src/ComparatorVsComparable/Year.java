@@ -25,5 +25,3 @@ class Brand implements Comparator<Car> {
         return o1.getBrand().compareTo(o2.getBrand());
     }
 }
-
-

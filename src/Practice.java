@@ -1,6 +1,7 @@
 public class Practice {
 
-    static Integer i =1;
+    static Integer i = 1;
+
     public static void main(String[] args) {
         System.out.println(i);
         m(i);
@@ -8,6 +9,6 @@ public class Practice {
     }
 
     private static void m(Integer i) {
-        i+=2;
+        i += 2;
     }
 }

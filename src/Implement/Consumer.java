@@ -1,6 +1,5 @@
 package Implement;
 
-
 @FunctionalInterface
 public interface Consumer<T> {
 

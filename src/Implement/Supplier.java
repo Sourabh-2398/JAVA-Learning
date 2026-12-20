@@ -1,5 +1,5 @@
 package Implement;
 
-public interface Supplier <T>{
+public interface Supplier<T> {
     T get();
 }

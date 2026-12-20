@@ -2,9 +2,7 @@ package CustomAnnotation;
 
 @Category(name = "Bird")
 @Category(name = "LivingThing")
-@Category(name= "carnivorous")
+@Category(name = "carnivorous")
 public class Eagle {
-    public void fly(){
-
-    }
+    public void fly() {}
 }

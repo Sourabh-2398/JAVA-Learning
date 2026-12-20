@@ -1,5 +1,5 @@
 package Implement;
 
-public interface Predicate <T>{
+public interface Predicate<T> {
     boolean test(T t);
 }

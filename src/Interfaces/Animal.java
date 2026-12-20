@@ -1,15 +1,14 @@
 package Interfaces;
 
-public class Animal implements Bird{
+public class Animal implements Bird {
 
     @Override
     public void fly() {
-       System.out.println("Animal can't fly");
+        System.out.println("Animal can't fly");
     }
 
     @Override
-    public void eat(){
+    public void eat() {
         System.out.println("Animal is eating");
-
     }
 }
